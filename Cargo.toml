@@ -10,7 +10,7 @@ license = "MIT"
 [dependencies]
 serenity = { git="https://github.com/serenity-rs/serenity", rev = "e114212", default-features = false, features = ["rustls_backend", "client", "gateway", "model", "cache"] }
 
-rig-core = { version = "0.34", default-features = false, features = ["reqwest", "rustls"] }
+rig-core = { version = "0.36", default-features = false, features = ["reqwest", "rustls"] }
 
 tokio = { version = "1", features = ["macros", "rt-multi-thread", "fs", "sync", "time", "signal"] }
 tokio-cron-scheduler = "0.15"
@@ -35,7 +35,7 @@ iana-time-zone = "0.1.65"
 reqwest = { version = "0.13", default-features = false, features = ["rustls", "json", "gzip", "brotli", "query"] }
 rusty_ytdl = { git = "https://github.com/Mithronn/rusty_ytdl", default-features = false, features = ["search", "rustls"] }
 
-bollard = "0.20"
+bollard = "0.21"
 
 sys-locale = "0.3"
 

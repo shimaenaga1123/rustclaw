@@ -178,7 +178,7 @@ impl VectorDb {
                 .filter(|t: &ConversationTurn| !exclude.contains(&t.id))
                 .collect();
 
-            turns.sort_by(|a, b| a.timestamp_micros.cmp(&b.timestamp_micros));
+            turns.sort_by_key(|a| a.timestamp_micros);
             turns.truncate(top_k);
             Ok(turns)
         })
