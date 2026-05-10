@@ -1,2 +1,4 @@
 [tools]
+"cargo:cargo-dist" = "latest"
+"cargo:cargo-release" = "latest"
 rust = "latest"
